@@ -1,81 +1,291 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:layout_gravity="center"
-    android:orientation="vertical">
-
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:gravity="center"
-        android:text="New Position"
-        android:textSize="34sp"
-        android:textStyle="bold" />
+    android:background="#F3F7FC"
+    android:fillViewport="true">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="vertical">
+        android:orientation="vertical"
+        android:padding="20dp">
 
-        <EditText
-            android:id="@+id/edPesudo"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:ems="10"
-            android:hint="saisir votre pesudo"
-            android:inputType="text" />
-
-        <EditText
-            android:id="@+id/edNumero"
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:ems="10"
-            android:hint="saisir votre numero"
-            android:inputType="text" />
-
-        <EditText
-            android:id="@+id/edLongitude"
+        <!-- Titre -->
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:ems="10"
-            android:hint="saisir votre longitude"
-            android:inputType="text" />
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="20dp">
 
-        <EditText
-            android:id="@+id/edLatitude"
+            <ImageView
+                android:layout_width="55dp"
+                android:layout_height="55dp"
+                android:src="@drawable/ic_place"
+                android:tint="#0755C9"
+                android:contentDescription="Position"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="New Position"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="#17365D"
+                android:layout_marginTop="10dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ajouter une nouvelle position"
+                android:textSize="14sp"
+                android:textColor="#8995A8"
+                android:layout_marginTop="5dp"/>
+
+        </LinearLayout>
+
+        <!-- Formulaire -->
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:ems="10"
-            android:hint="saisir  votre latitude"
-            android:inputType="text" />
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="#FFFFFF"
+            android:elevation="4dp">
+
+            <!-- Pseudo -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pseudo"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textColor="#17365D"
+                android:layout_marginBottom="6dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:background="#F3F7FC"
+                android:paddingHorizontal="12dp"
+                android:layout_marginBottom="15dp">
+
+                <ImageView
+                    android:layout_width="23dp"
+                    android:layout_height="23dp"
+                    android:src="@drawable/ic_person"
+                    android:tint="#0755C9"
+                    android:contentDescription="Pseudo"/>
+
+                <EditText
+                    android:id="@+id/edPesudo"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:hint="Saisir votre pseudo"
+                    android:inputType="textPersonName"
+                    android:textSize="14sp"
+                    android:textColor="#17365D"
+                    android:textColorHint="#8995A8"
+                    android:paddingStart="12dp"
+                    android:background="@android:color/transparent"/>
+
+            </LinearLayout>
+
+            <!-- Numero -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Numéro de téléphone"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textColor="#17365D"
+                android:layout_marginBottom="6dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:background="#F3F7FC"
+                android:paddingHorizontal="12dp"
+                android:layout_marginBottom="15dp">
+
+                <ImageView
+                    android:layout_width="23dp"
+                    android:layout_height="23dp"
+                    android:src="@drawable/ic_phone"
+                    android:tint="#0755C9"
+                    android:contentDescription="Téléphone"/>
+
+                <EditText
+                    android:id="@+id/edNumero"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:hint="Saisir votre numéro"
+                    android:inputType="phone"
+                    android:maxLength="15"
+                    android:textSize="14sp"
+                    android:textColor="#17365D"
+                    android:textColorHint="#8995A8"
+                    android:paddingStart="12dp"
+                    android:background="@android:color/transparent"/>
+
+            </LinearLayout>
+
+            <!-- Longitude -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Longitude"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textColor="#17365D"
+                android:layout_marginBottom="6dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:background="#EEF2F7"
+                android:paddingHorizontal="12dp"
+                android:layout_marginBottom="15dp">
+
+                <ImageView
+                    android:layout_width="23dp"
+                    android:layout_height="23dp"
+                    android:src="@drawable/ic_longitude"
+                    android:tint="#0755C9"
+                    android:contentDescription="Longitude"/>
+
+                <EditText
+                    android:id="@+id/edLongitude"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:hint="Longitude"
+                    android:inputType="numberDecimal|numberSigned"
+                    android:textSize="14sp"
+                    android:textColor="#17365D"
+                    android:textColorHint="#8995A8"
+                    android:paddingStart="12dp"
+                    android:background="@android:color/transparent"
+                    android:enabled="false"/>
+
+            </LinearLayout>
+
+            <!-- Latitude -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Latitude"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:textColor="#17365D"
+                android:layout_marginBottom="6dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:background="#EEF2F7"
+                android:paddingHorizontal="12dp"
+                android:layout_marginBottom="10dp">
+
+                <ImageView
+                    android:layout_width="23dp"
+                    android:layout_height="23dp"
+                    android:src="@drawable/ic_latitude"
+                    android:tint="#0755C9"
+                    android:contentDescription="Latitude"/>
+
+                <EditText
+                    android:id="@+id/edLatitude"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:hint="Latitude"
+                    android:inputType="numberDecimal|numberSigned"
+                    android:textSize="14sp"
+                    android:textColor="#17365D"
+                    android:textColorHint="#8995A8"
+                    android:paddingStart="12dp"
+                    android:background="@android:color/transparent"
+                    android:enabled="false"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Boutons -->
+        <LinearLayout
+            android:id="@+id/or"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="20dp">
+
+            <!-- Ajouter -->
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnsave"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="Ajouter"
+                app:drawableStartCompat="@drawable/ic_save"
+                app:drawableTint="#FFFFFF"
+                android:drawablePadding="10dp"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textAllCaps="false"
+                android:backgroundTint="#0755C9"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- Annuler -->
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnannul"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="Annuler"
+                app:drawableStartCompat="@drawable/ic_cancel"
+                app:drawableTint="#FFFFFF"
+                android:drawablePadding="10dp"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textAllCaps="false"
+                android:backgroundTint="#E05252"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- Maps -->
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnmaps"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="Maps"
+                app:drawableStartCompat="@drawable/ic_map"
+                app:drawableTint="#FFFFFF"
+                android:drawablePadding="10dp"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textAllCaps="false"
+                android:backgroundTint="#159BBD"/>
+
+        </LinearLayout>
 
     </LinearLayout>
 
-    <LinearLayout
-        android:id="@+id/or"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:orientation="vertical">
-
-        <Button
-            android:id="@+id/btnsave"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Ajouter" />
-
-        <Button
-            android:id="@+id/btnannul"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Annuler" />
-
-        <Button
-            android:id="@+id/btnmaps"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Maps" />
-
-    </LinearLayout>
-
-</LinearLayout>
+</ScrollView>

@@ -1,43 +1,92 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical">
+    android:orientation="vertical"
+    android:background="#F3F7FC"
+    android:padding="20dp">
 
+    <!-- Titre principal -->
     <TextView
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:text="MyBestLocations"
+        android:textSize="27sp"
+        android:textStyle="bold"
+        android:textColor="#0755C9"
         android:gravity="center"
-        android:text="Demander une position"
-        android:textSize="24sp" />
+        android:fontFamily="sans-serif"
+        android:layout_marginTop="15dp"
+        android:layout_marginBottom="8dp"/>
 
-    <EditText
-        android:id="@+id/phone"
+    <!-- Description -->
+    <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:ems="10"
-        android:hint="saisir le numero +126"
-        android:inputType="phone" />
+        android:text="Gérez et partagez vos endroits préférés"
+        android:textSize="14sp"
+        android:textColor="#718096"
+        android:gravity="center"
+        android:layout_marginBottom="25dp"/>
 
-    <Button
-        android:id="@+id/BtnSendSms"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:shadowColor="#673AB7"
-        android:text="Envoie Sms" />
-
+    <!-- Bouton d'affichage -->
     <Button
         android:id="@+id/btnFetchData"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="FetchAllData" />
+        android:layout_height="58dp"
+        android:text="⌖   Afficher toutes les positions"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#0755C9"
+        android:elevation="5dp"
+        android:stateListAnimator="@null"/>
 
+    <!-- En-tête de la liste -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginTop="28dp"
+        android:layout_marginBottom="12dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Positions disponibles"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#17365D"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mes lieux"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:textColor="#0755C9"
+            android:background="#DCEBFF"
+            android:padding="9dp"/>
+
+    </LinearLayout>
+
+    <!-- Liste des positions -->
     <ListView
         android:id="@+id/lv_position"
         android:layout_width="match_parent"
-        android:layout_height="match_parent" />
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@android:color/transparent"
+        android:divider="#E2EAF4"
+        android:dividerHeight="10dp"
+        android:padding="3dp"
+        android:clipToPadding="false"
+        android:scrollbars="vertical"/>
 
 </LinearLayout>

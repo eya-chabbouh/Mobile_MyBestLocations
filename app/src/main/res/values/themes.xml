@@ -1,9 +1,20 @@
+
 <resources xmlns:tools="http://schemas.android.com/tools">
+
     <!-- Base application theme. -->
     <style name="Base.Theme.MyBestLocations" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+
+        <!-- Couleur de la barre supérieure Android -->
+        <item name="android:statusBarColor">#0B57D0</item>
+
+        <!-- Icônes et heure en blanc -->
+        <item name="android:windowLightStatusBar">false</item>
+
+        <!-- Couleur de la barre de navigation inférieure -->
+        <item name="android:navigationBarColor">#F3F7FC</item>
+
     </style>
 
     <style name="Theme.MyBestLocations" parent="Base.Theme.MyBestLocations" />
+
 </resources>

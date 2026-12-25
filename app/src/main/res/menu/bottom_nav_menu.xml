@@ -1,14 +1,24 @@
-<?xml version="1.0" encoding="utf-8"?>
+
 <menu xmlns:android="http://schemas.android.com/apk/res/android">
-<item
-    android:id="@+id/nav_home"
-    android:icon="@drawable/outline_add_home_24"
-    android:title="Home"
-    />
+
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/outline_add_home_24"
+        android:title="Home" />
+
     <item
         android:id="@+id/nav_new"
         android:icon="@drawable/outline_add_box_24"
-        android:title="New"
-        />
+        android:title="New" />
+
+    <item
+        android:id="@+id/nav_request"
+        android:icon="@android:drawable/ic_menu_send"
+        android:title="Request" />
+
+    <item
+        android:id="@+id/nav_map"
+        android:icon="@android:drawable/ic_menu_mapmode"
+        android:title="Map" />
 
 </menu>

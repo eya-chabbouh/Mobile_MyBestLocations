@@ -15,4 +15,7 @@ public class Utilities {
     public static  String URL_GET_All_POSITIONS="http://"+IPSERVEUR+"/webServes/getall.php";
     public static  String URL_Add_POSITIONS="http://"+IPSERVEUR+"/webServes/addposition.php";
 
+    public static String URL_UPDATE_POSITIONS ="http://" + IPSERVEUR + "/webServes/updateposition.php";
+
+    public static String URL_DELETE_POSITIONS ="http://" + IPSERVEUR + "/webServes/deleteposition.php";
 }

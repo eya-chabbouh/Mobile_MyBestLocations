@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#0755C9"
+    android:padding="24dp">
+
+    <ImageView
+        android:layout_width="145dp"
+        android:layout_height="145dp"
+        android:src="@drawable/ic_launcher"
+        android:contentDescription="Logo application"
+        android:scaleType="fitCenter"
+        android:background="#FFFFFF"
+        android:padding="15dp"
+        android:elevation="12dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="MyBestLocations"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:fontFamily="sans-serif"
+        android:letterSpacing="0.02"
+        android:layout_marginTop="28dp"/>
+
+    <View
+        android:layout_width="65dp"
+        android:layout_height="4dp"
+        android:background="#39D5F5"
+        android:layout_marginTop="16dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Find and share your favorite places"
+        android:textSize="15sp"
+        android:textColor="#E3F2FD"
+        android:fontFamily="sans-serif"
+        android:gravity="center"
+        android:layout_marginTop="18dp"/>
+
+    <ProgressBar
+        android:layout_width="45dp"
+        android:layout_height="45dp"
+        android:layout_marginTop="55dp"
+        android:indeterminate="true"
+        android:indeterminateTint="#FFFFFF"/>
+
+</LinearLayout>

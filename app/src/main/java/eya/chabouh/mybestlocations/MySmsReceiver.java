@@ -65,16 +65,16 @@ public class MySmsReceiver extends BroadcastReceiver {
                                     double longitude=location.getLongitude();
                                     double latitude = location.getLatitude();
                                     SmsManager manager = SmsManager.getDefault();
-                                    /*String mapsLink = "https://www.google.com/maps?q=" + latitude + "," + longitude;
+                                    String mapsLink = "https://www.google.com/maps?q=" + latitude + "," + longitude;
 
                                     String message = Utilities.RESPONSE_SMS
                                             + "\nLatitude : " + latitude
                                             + "\nLongitude : " + longitude
                                             + "\nGoogle Maps : " + mapsLink;
 
-                                    manager.sendTextMessage(phoneNumber, null, message, null, null);*/
+                                    manager.sendTextMessage(phoneNumber, null, message, null, null);
 
-                                    manager.sendTextMessage(phoneNumber,null,Utilities.RESPONSE_SMS+"#"+longitude+"#"+latitude,null,null);
+                                    /*manager.sendTextMessage(phoneNumber,null,Utilities.RESPONSE_SMS+"#"+longitude+"#"+latitude,null,null);*/
 
                                 }
 

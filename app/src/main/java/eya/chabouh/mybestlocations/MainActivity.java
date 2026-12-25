@@ -10,7 +10,7 @@ import android.view.LayoutInflater;
 import android.view.MenuItem;
 import android.view.View;
 import android.widget.ArrayAdapter;
-
+import android.graphics.Color;
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.app.ActivityCompat;
@@ -32,6 +32,7 @@ public class MainActivity extends AppCompatActivity {
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
+        getWindow().setStatusBarColor(Color.parseColor("#0B57D0"));
         super.onCreate(savedInstanceState);
         binding=ActivityMainBinding.inflate(LayoutInflater.from(MainActivity.this));
 
@@ -53,6 +54,21 @@ public class MainActivity extends AppCompatActivity {
                 if (menuItem.getItemId()==R.id.nav_new){
                     //translation
                     getSupportFragmentManager().beginTransaction().replace(R.id.host,new Fragment_New()).commit();
+                    return true;
+                }
+
+                if (menuItem.getItemId() == R.id.nav_request) {
+
+                    getSupportFragmentManager()
+                            .beginTransaction()
+                            .replace(R.id.host, new fragment_request())
+                            .commit();
+
+                    return true;
+                }
+                if (menuItem.getItemId()==R.id.nav_map){
+                    //translation
+                    getSupportFragmentManager().beginTransaction().replace(R.id.host,new fragment_map()).commit();
                     return true;
                 }
                 return false;

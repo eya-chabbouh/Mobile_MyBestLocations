@@ -2,4 +2,7 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <color name="nav_blue">#0755C9</color>
+    <color name="nav_gray">#8995A8</color>
 </resources>
